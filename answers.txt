@@ -1,0 +1,33 @@
+Lab 01 Answers
+
+6.1 ChoosingOption:
+
+* Nếu người dùng chọn "Cancel", chương trình sẽ không chọn phương án nào và có thể trả về giá trị đặc biệt (ví dụ null hoặc -1), hoặc kết thúc chương trình tùy cách xử lý.
+* Có thể tùy chỉnh các nút lựa chọn bằng cách dùng JOptionPane.showOptionDialog() và đặt tên như "Yes/No" hoặc "I do/I don't".
+
+6.2 InputFromKeyboard:
+
+* Lớp Scanner được dùng để nhập dữ liệu từ bàn phím.
+* Có thể nhập các kiểu dữ liệu như int, double, String.
+
+6.3 Triangle Program:
+
+* Chương trình dùng vòng lặp lồng nhau để in tam giác dấu *.
+* Số dấu * mỗi dòng theo công thức: 2*i - 1.
+
+6.4 Days of Month:
+
+* Chương trình kiểm tra năm nhuận.
+* Quy tắc: chia hết cho 4, trừ khi chia hết cho 100 nhưng không chia hết cho 400.
+* Dựa vào tháng và năm để xác định số ngày.
+
+6.5 Array Processing:
+
+* Sắp xếp mảng bằng Arrays.sort().
+* Tính tổng bằng cách cộng các phần tử.
+* Tính trung bình = tổng / số phần tử.
+
+6.6 Matrix Addition:
+
+* Cộng hai ma trận cùng kích thước.
+* Mỗi phần tử của ma trận kết quả = tổng 2 phần tử tương ứng.
